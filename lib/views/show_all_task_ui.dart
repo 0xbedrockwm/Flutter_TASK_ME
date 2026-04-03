@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_task_app/views/add_task_ui.dart';
 
 class ShowAllTaskUi extends StatefulWidget {
   const ShowAllTaskUi({super.key});
@@ -19,7 +20,15 @@ class _ShowAllTaskUiState extends State<ShowAllTaskUi> {
         ),
       ),
       floatingActionButton: FloatingActionButton(
-        onPressed: () {},
+        onPressed: () {
+          //เปิดไปหน้า ad task_ui แบบย้อนกลับได้
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => AddTaskUi(),
+            ),
+          );
+        },
         child: Icon(
           Icons.add,
           color: Colors.white,
